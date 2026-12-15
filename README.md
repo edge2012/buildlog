@@ -1,6 +1,6 @@
 # buildlog
 
-一人公司的探索日志：产品、工具与基础设施。
+探索日志：一个人做产品与工具的实践记录。
 
 GitHub Pages 发布：Settings → Pages → Source 选 `Deploy from a branch`，分支 `main`，目录 `/ (root)`。
 
